@@ -20,12 +20,17 @@ int updateProduct(Product *p); //제품을 수정하는 함수
 
 int deleteProduct(Product *p); //제품을 삭제하는 함수
 
+void rankingProduct(Product *p); //제품을 별점순대로 보여주는 함수
+
+
+
 typedef struct {
-    char name[100];
-    int weight;
-    int price;
-    int standPrice;
-    int star;
+    char name[100]; //화장품 이름
+    int weight; //화장품 무게
+    int price; //화장품 가격
+    int star; //화장품 별점
+    int color; //화장품 색깔
+    int pcolor; //퍼스널컬러   
 } Product;
 
 
