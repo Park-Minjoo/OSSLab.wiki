@@ -1,0 +1,1 @@
+CRUD함수 구현을 기본으로 하는 miniproject입니다. 
