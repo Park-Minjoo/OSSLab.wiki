@@ -47,5 +47,9 @@ typedef struct {
  
 } Product; 
 
+* mini project 주제 및 설명
 
+* 각 함수 담당자 및 개발일정
+
+* 각 함수의 기능에 대한 간단한 설명
 
